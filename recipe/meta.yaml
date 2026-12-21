@@ -3,7 +3,7 @@
 
 package:
   name: r-polite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0d54bbc0dbe747f437eb5b6ed004ba5fe4c8d344a5d679f7d16159d14dc2e0ee
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
